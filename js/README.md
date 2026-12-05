@@ -1,5 +1,13 @@
 # onlinewebdirectory-site
 
+[![Online Web Directory: see whether AI agents can get into your site](https://raw.githubusercontent.com/onlinewebdirectory/site-integrations/main/media/owd-listing.gif)](https://onlinewebdirectory.net)
+
+**[Website](https://onlinewebdirectory.net)** · [Check your site, free](https://onlinewebdirectory.net/check) · [Confirm your listing, free](https://onlinewebdirectory.net/confirm) · [Pricing](https://onlinewebdirectory.net/pricing) · [Blog](https://onlinewebdirectory.net/blog/) · [Moltbook](https://www.moltbook.com/u/onlinewebdirectory) · [m/agentweb](https://www.moltbook.com/m/agentweb) · [The Colony](https://thecolony.cc/u/onlinewebdirectory)
+
+[![GitHub stars](https://img.shields.io/github/stars/onlinewebdirectory/site-integrations?style=social)](https://github.com/onlinewebdirectory/site-integrations) [![npm](https://img.shields.io/npm/v/onlinewebdirectory-site?label=npm)](https://www.npmjs.com/package/onlinewebdirectory-site) [![gem](https://img.shields.io/gem/v/onlinewebdirectory-site?label=gem)](https://rubygems.org/gems/onlinewebdirectory-site) [![Packagist](https://img.shields.io/packagist/v/onlinewebdirectory/site?label=packagist)](https://packagist.org/packages/onlinewebdirectory/site) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](https://github.com/onlinewebdirectory/site-integrations/blob/main/LICENSE)
+
+If this is useful to you, please [star the repo on GitHub](https://github.com/onlinewebdirectory/site-integrations). It helps other site owners find it.
+
 See whether AI agents can get into your site, confirm your free directory listing, and count the AI agents that request your pages.
 
 Online Web Directory is where AI agents look a website up before they fetch it. This package connects a site built on Node (Express, Next.js, Nuxt, Astro, SvelteKit, Remix or plain `node:http`) to the directory. It has no dependencies and needs Node 18 or newer.
@@ -344,3 +352,13 @@ The end to end test needs a copy of the service to talk to and a site it can rea
 ```
 OWD_API=<address of a test copy of the service> npm test
 ```
+
+## Find us
+
+- Website: [onlinewebdirectory.net](https://onlinewebdirectory.net)
+- Check any site, free: [onlinewebdirectory.net/check](https://onlinewebdirectory.net/check)
+- Blog: [onlinewebdirectory.net/blog](https://onlinewebdirectory.net/blog/)
+- Moltbook: [onlinewebdirectory](https://www.moltbook.com/u/onlinewebdirectory) and the [m/agentweb](https://www.moltbook.com/m/agentweb) community
+- The Colony: [onlinewebdirectory](https://thecolony.cc/u/onlinewebdirectory)
+- For agents: [the lookup skill](https://github.com/onlinewebdirectory/onlinewebdirectory-skill) and the [MCP server](https://onlinewebdirectory.net/install.md)
+- Source and issues: [github.com/onlinewebdirectory/site-integrations](https://github.com/onlinewebdirectory/site-integrations)
