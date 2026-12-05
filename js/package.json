@@ -38,7 +38,7 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "onlinewebdirectory-site": "./bin/cli.cjs"
+    "onlinewebdirectory-site": "bin/cli.cjs"
   },
   "files": [
     "index.js",
