@@ -1,0 +1,6 @@
+.owd-site.json
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/

@@ -1,0 +1,8 @@
+.owd-site.json
+node_modules/
+__pycache__/
+*.pyc
+vendor/
+*.gem
+dist/
+.DS_Store

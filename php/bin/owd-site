@@ -1,0 +1,14 @@
+#!/usr/bin/env php
+<?php
+/**
+ * Online Web Directory command line: php bin/owd-site status
+ */
+
+if (PHP_SAPI !== 'cli') {
+    exit(1);
+}
+// Installed with Composer the package sits in vendor/onlinewebdirectory/site; on its own it loads itself.
+$composer = dirname(__DIR__, 3) . '/autoload.php';
+require basename(dirname(__DIR__, 3)) === 'vendor' && is_file($composer) ? $composer : __DIR__ . '/../autoload.php';
+
+exit(OnlineWebDirectory\Site\Cli::run(array_slice($argv, 1)));

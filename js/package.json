@@ -1,0 +1,62 @@
+{
+  "name": "onlinewebdirectory-site",
+  "version": "1.0.0",
+  "description": "See whether AI agents can get into your site, confirm your free Online Web Directory listing, and count the AI agents that request your pages. For Express, Next.js, Nuxt, Astro, SvelteKit, Remix and plain Node.",
+  "keywords": [
+    "ai agents",
+    "llms.txt",
+    "robots.txt",
+    "directory",
+    "express",
+    "nextjs",
+    "nuxt",
+    "astro",
+    "sveltekit",
+    "remix"
+  ],
+  "homepage": "https://onlinewebdirectory.net/",
+  "author": "Online Web Directory (https://onlinewebdirectory.net/about)",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./lib/node.cjs",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "require": "./lib/node.cjs"
+    },
+    "./web": {
+      "types": "./web.d.ts",
+      "import": "./web.js",
+      "require": "./lib/web.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "onlinewebdirectory-site": "./bin/cli.cjs"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "web.js",
+    "web.d.ts",
+    "lib",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "check": "for f in index.js web.js lib/*.cjs bin/*.cjs; do node --check \"$f\" || exit 1; done"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onlinewebdirectory/site-integrations.git",
+    "directory": "js"
+  }
+}
