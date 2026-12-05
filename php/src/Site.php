@@ -146,6 +146,10 @@ class Site
     {
         try {
             $path = Visits::cleanPath($path);
+            // The private file is never handed out, wherever it was put.
+            if (strpos(basename($path), '.owd-site') === 0 && $path !== self::PROOF_PATH) {
+                return array('status' => 404, 'headers' => array('Content-Type' => 'text/plain; charset=utf-8', 'Cache-Control' => 'no-store'), 'body' => "Not found\n");
+            }
             if (in_array(strtoupper($method), array('GET', 'HEAD'), true)) {
                 if ($path === self::PROOF_PATH) {
                     $proof = $this->proof();

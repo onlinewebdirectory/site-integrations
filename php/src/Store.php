@@ -16,12 +16,44 @@ class Store
     public function __construct(?string $path = null)
     {
         $path = $path !== null && $path !== '' ? $path : Env::get('OWD_SITE_FILE');
-        $this->path = $path !== '' ? $path : getcwd() . DIRECTORY_SEPARATOR . self::FILE_NAME;
+        if ($path !== '') {
+            $this->path = $path;
+            return;
+        }
+        // No place was named. During a web request the working folder is usually
+        // the folder the web server hands out, so nothing is read or kept there:
+        // the key comes from OWD_SITE_KEY, or from a file the owner names.
+        if (!in_array(PHP_SAPI, array('cli', 'phpdbg'), true)) {
+            $this->path = '';
+            return;
+        }
+        $this->path = getcwd() . DIRECTORY_SEPARATOR . self::FILE_NAME;
+        $this->guarded = true;
+    }
+
+    /** @var bool True when the place was chosen for the owner, not by them. */
+    private $guarded = false;
+
+    /**
+     * Whether a folder looks like one a web server hands out to anyone.
+     */
+    public static function publicFolder(string $dir): bool
+    {
+        $name = strtolower(basename($dir));
+        if (in_array($name, array('public', 'public_html', 'htdocs', 'www', 'web', 'html', 'wwwroot', 'httpdocs', 'docroot'), true)) {
+            return true;
+        }
+        foreach (array('index.php', 'index.html', 'index.htm') as $index) {
+            if (is_file($dir . DIRECTORY_SEPARATOR . $index)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     public function read(): array
     {
-        return self::readJson($this->path);
+        return $this->path === '' ? array() : self::readJson($this->path);
     }
 
     public function get(string $name): ?string
@@ -49,6 +81,12 @@ class Store
 
     public function write(array $data): void
     {
+        if ($this->path === '') {
+            throw new \RuntimeException('No private file is set. Set OWD_SITE_FILE to a path outside the folder your web server hands out.');
+        }
+        if ($this->guarded && self::publicFolder(dirname($this->path))) {
+            throw new \RuntimeException('This folder looks like one your web server hands out, so the private file is not kept here. Run the command from a folder above it, or name a place with --file or OWD_SITE_FILE.');
+        }
         ksort($data);
         self::writeJson($this->path, $data, true);
     }

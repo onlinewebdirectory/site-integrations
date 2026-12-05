@@ -56,7 +56,7 @@ The file is made with mode 0600. It holds your key. Add it to `.gitignore`, neve
 | --- | --- | --- |
 | `OWD_SITE_KEY` | `key` | Your site key. When neither is set, the key is read from `.owd-site.json`. |
 | `OWD_SITE_PROOF` | `proof` | The proof to serve while you connect. When neither is set, the proof is read from `.owd-site.json`. |
-| `OWD_SITE_FILE` | `file` | Where `.owd-site.json` is kept. Default: the working folder. |
+| `OWD_SITE_FILE` | `file` | Where `.owd-site.json` is kept. Default for the command line tool: the working folder. During a web request there is no default: set this, or set `OWD_SITE_KEY`. Always a place outside the folder your web server hands out. |
 | `OWD_SITE_DIR` | `dir` | A writable folder for the counts. Default: `sys_get_temp_dir()`. |
 | `OWD_API` | `api` | The service address. Default: `https://onlinewebdirectory.net`. |
 
