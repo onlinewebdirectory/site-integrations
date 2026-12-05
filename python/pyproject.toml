@@ -21,6 +21,9 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://onlinewebdirectory.net/"
+Documentation = "https://onlinewebdirectory.net/integrations/django"
+Source = "https://github.com/onlinewebdirectory/site-integrations/tree/main/python"
+Blog = "https://onlinewebdirectory.net/blog/"
 
 [project.scripts]
 owd-site = "onlinewebdirectory_site.cli:main"
