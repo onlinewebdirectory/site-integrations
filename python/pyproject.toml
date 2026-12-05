@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "onlinewebdirectory_site"
-version = "1.0.0"
+version = "1.0.1"
 description = "Connect a Python site to Online Web Directory: see whether AI agents can get in, confirm your free listing, and count the AI agents that request your pages."
 readme = "README.md"
 requires-python = ">=3.9"

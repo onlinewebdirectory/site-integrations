@@ -9,7 +9,7 @@ import urllib.request
 
 from .store import Store
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 DEFAULT_API = "https://onlinewebdirectory.net"
 UNREACHABLE = "Online Web Directory could not be reached. Try again in a moment."
 NO_ANSWER = "Online Web Directory gave no answer. Try again in a moment."

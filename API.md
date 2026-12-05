@@ -52,7 +52,7 @@ Every call below sends `Authorization: Bearer <key>`. 401 means the key is no lo
 
 ## The badge
 
-`POST /site/badge` asks the service to look for the badge on the site's home page (at most once every ten minutes). Returns `{ badge: "found" | "missing" | "wait", site }`. Once found, the link from the directory page to the site is a normal followed link.
+`POST /site/badge` asks the service to look for the badge on the site's home page (at most once every ten minutes). Returns `{ badge: "found" | "missing" | "wait", site }`. The site answer's `link` says whether the directory page links to the site with a `followed` or a `nofollow` link; followed comes with the verified claim.
 
 ## Requests from AI agents
 

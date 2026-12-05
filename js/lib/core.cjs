@@ -7,7 +7,7 @@
  * The package decides nothing by itself. It draws what the service returns.
  */
 
-const VERSION = '1.0.1';
+const VERSION = '1.0.2';
 const DEFAULT_API = 'https://onlinewebdirectory.net';
 const PROOF_PATH = '/.well-known/owd-site.txt';
 const LLMS_PATH = '/llms.txt';

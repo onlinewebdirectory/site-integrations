@@ -7,7 +7,7 @@ namespace OnlineWebDirectory\Site;
  */
 class Client
 {
-    const VERSION = '1.0.0';
+    const VERSION = '1.0.1';
     const DEFAULT_API = 'https://onlinewebdirectory.net';
     const UNREACHABLE = 'Online Web Directory could not be reached. Try again in a moment.';
     const NO_ANSWER = 'Online Web Directory gave no answer. Try again in a moment.';

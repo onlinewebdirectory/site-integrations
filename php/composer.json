@@ -2,7 +2,7 @@
     "name": "onlinewebdirectory/site",
     "description": "Connect a PHP site to Online Web Directory: see whether AI agents can get in, confirm your free listing, and count the AI agents that request your pages.",
     "type": "library",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "homepage": "https://onlinewebdirectory.net/",
     "keywords": ["ai agents", "llms.txt", "robots.txt", "directory", "laravel"],

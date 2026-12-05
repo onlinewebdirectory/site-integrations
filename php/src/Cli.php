@@ -32,7 +32,7 @@ TEXT;
     const NAME = 'php bin/owd-site';
 
     const BADGE_WORDS = array(
-        'found' => 'We found the badge on your home page. The link from your directory page to your site is now a normal followed link.',
+        'found' => 'We found the badge on your home page.',
         'wait' => 'We looked a moment ago. Try again in ten minutes.',
         'missing' => 'We could not find the badge on your home page yet. If your site uses a page cache, clear it, then run this command again.',
     );

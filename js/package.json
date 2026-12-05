@@ -1,6 +1,6 @@
 {
   "name": "onlinewebdirectory-site",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "See whether AI agents can get into your site, confirm your free Online Web Directory listing, and count the AI agents that request your pages. For Express, Next.js, Nuxt, Astro, SvelteKit, Remix and plain Node.",
   "keywords": [
     "ai agents",
