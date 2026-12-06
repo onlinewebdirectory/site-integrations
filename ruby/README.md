@@ -168,7 +168,7 @@ owd-site badge
 - `status` shows pass or fail, the score, the date checked, your listing, what is paid and the prices. After the result it shows what to do next, in the service's own words, with the command or the page for each step.
 - `listing` needs `--email` the first time only. Give `--name`, `--about` and `--kind` every time: the listing is saved as you send it. `--kind` is one of the kinds the service lists. `--contact` is optional: an email address at your domain or an https page on it.
 - `buy` prints the address of the payment page. Open it in your browser to pay by card.
-- `badge` asks the service to look for the badge on your home page, at most once every ten minutes. The followed link from your directory page comes with the verified claim.
+- `badge` asks the service to look for the badge on your home page, at most once every ten minutes. The dofollow link from your directory page comes with the verified claim.
 - When the service refuses something, its own words are printed and the command exits with 1.
 
 The same calls are on `OnlineWebDirectory::Site::Client` for your own code: `site`, `listing`, `visits`, `order`, `report`, `recheck`, `badge_check`. A refusal raises `OnlineWebDirectory::Site::Error` with the service's words in `message` and the status in `status`. When the service answers 401 the key is no longer valid: it is forgotten and you connect again.

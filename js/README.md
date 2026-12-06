@@ -240,7 +240,7 @@ npx onlinewebdirectory-site badge
 - `buy` prints the address of the payment page. Open it in your browser.
 - `report` shows each line of the fix report and says which fixes this package can apply.
 - `recheck` asks for a fresh look at your site. It comes with the monitor or the fix report. Run it once after a deploy.
-- `badge` asks the service to look for the badge on your home page, at most once every ten minutes. The followed link from your directory page comes with the verified claim.
+- `badge` asks the service to look for the badge on your home page, at most once every ten minutes. The dofollow link from your directory page comes with the verified claim.
 
 The site key is printed once, by `verify`, and never again.
 
